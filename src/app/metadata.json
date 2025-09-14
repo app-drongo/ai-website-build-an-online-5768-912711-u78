@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Home",
+    "route": "/",
+    "title": "Home | build-an-online-5768",
+    "description": "Home page for build-an-online-5768"
+  },
+  {
+    "name": "Product Collections",
+    "route": "/products",
+    "title": "Product Collections | build-an-online-5768",
+    "description": "Product Collections page for build-an-online-5768"
+  },
+  {
+    "name": "About",
+    "route": "/about",
+    "title": "About | build-an-online-5768",
+    "description": "About page for build-an-online-5768"
+  }
+]
